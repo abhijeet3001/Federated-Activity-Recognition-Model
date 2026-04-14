@@ -39,6 +39,8 @@ assets/
 variables/
 saved_model.pb
 keras_metadata.pb
+*.keras
+*.tflite
 logs/
 events.out.tfevents.*
 

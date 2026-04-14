@@ -1,9 +1,6 @@
-"""
-Quick look at the sensor windows before building the model.
-
-Plots one 128-sample window of each activity (6 channels) and prints how
-much data ends up on each edge node. Saves the figure to plots/.
-"""
+# Quick look at the windows before building anything.
+# Plots one window per activity and prints how much data each edge node
+# ended up with. Figure saved to plots/.
 
 import os
 
